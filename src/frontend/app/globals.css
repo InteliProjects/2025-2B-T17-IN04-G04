@@ -1,0 +1,121 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+:root {
+  /* Background colors */
+  --background: #fff8eb;
+  --background-white: #ffffff;
+  --foreground: #21272a;
+  
+  /* Brand colors */
+  --primary-orange: #ff6200;
+  --off-white: #fff8eb;
+  
+  /* Status colors */
+  --status-critical: #d11919;
+  --status-severe: #ff9800;
+  --status-adequate: #56d250;
+  
+  /* Text colors */
+  --text-dark: #424242;
+  --text-gray: #697077;
+  --text-light: #21272a;
+  
+  /* UI colors */
+  --border-light: rgba(0, 0, 0, 0.08);
+  --shadow-light: rgba(0, 0, 0, 0.19);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary-orange);
+  --color-off-white: var(--off-white);
+  --color-critical: var(--status-critical);
+  --color-severe: var(--status-severe);
+  --color-adequate: var(--status-adequate);
+  --font-sans: var(--font-roboto);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Roboto', Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e5e5e5;
+  border-radius: 30px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b9b9b9;
+  border-radius: 30px;
+}
+
+/* Animação de alerta piscando */
+@keyframes alertPulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.5;
+    transform: scale(1.1);
+  }
+}
+
+.animate-alert-pulse {
+  animation: alertPulse 1s ease-in-out infinite;
+}
+
+/* Animação de borda pulsante para cards de alerta */
+@keyframes borderPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(209, 25, 25, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 8px rgba(209, 25, 25, 0);
+  }
+}
+
+.animate-border-pulse {
+  animation: borderPulse 2s ease-in-out infinite;
+}
+
+/* Custom Leaflet Popup Styles */
+.leaflet-popup-content-wrapper {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  padding: 0;
+}
+
+.leaflet-popup-content {
+  margin: 8px 10px;
+  font-family: 'Roboto', Arial, sans-serif;
+}
+
+.leaflet-popup-tip {
+  background: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.leaflet-popup-close-button {
+  display: none;
+}
+
+.leaflet-container a.leaflet-popup-close-button {
+  display: none;
+}

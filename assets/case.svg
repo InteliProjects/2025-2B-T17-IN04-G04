@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="10cm"
+   height="10cm"
+   viewBox="0 0 100 100"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (2aeb623e1d, 2025-05-12)"
+   sodipodi:docname="case.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="cm"
+     showguides="false"
+     inkscape:zoom="2"
+     inkscape:cx="134.5"
+     inkscape:cy="199.75"
+     inkscape:window-width="1854"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer2" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Base"
+     inkscape:groupmode="layer"
+     id="layer1"
+     style="display:inline">
+    <g
+       id="g5"
+       inkscape:label="PCB"
+       transform="translate(-0.1845814,-0.14361114)">
+      <g
+         id="g2"
+         transform="translate(35.858888,25.857924)">
+        <rect
+           style="fill:#ffffff;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;paint-order:fill markers stroke"
+           id="rect2"
+           width="28"
+           height="48"
+           x="0.14111172"
+           y="0.14207514" />
+        <text
+           xml:space="preserve"
+           style="font-size:3.175px;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;stroke:none;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;paint-order:fill markers stroke"
+           x="8.7312498"
+           y="24.870832"
+           id="text2"><tspan
+             sodipodi:role="line"
+             id="tspan2"
+             style="fill:#000000;stroke:none;stroke-width:0.2"
+             x="8.7312498"
+             y="24.870832">ESP 32</tspan></text>
+      </g>
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect3"
+         width="2.8729191"
+         height="11.872919"
+         x="65.448555"
+         y="26" />
+      <circle
+         style="fill:none;stroke:#000000;stroke-width:0.302939;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="path3"
+         cx="66.88501"
+         cy="28.012701"
+         r="0.99531418" />
+      <circle
+         style="fill:none;stroke:#000000;stroke-width:0.302939;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="circle3"
+         cx="66.88501"
+         cy="31.964949"
+         r="0.99531418" />
+      <circle
+         style="fill:none;stroke:#000000;stroke-width:0.302939;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="circle4"
+         cx="66.88501"
+         cy="35.917194"
+         r="0.99531418" />
+    </g>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Case">
+    <path
+       id="rect4"
+       style="opacity:0.5;fill:#666666;stroke:none;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;paint-order:fill markers stroke"
+       d="m 51.976155,15.363403 a 2.5557289,2.5915141 0 0 0 -2.555916,2.591573 v 4.492749 H 33.940564 V 77.265051 H 49.420239 V 81.7578 a 2.5557289,2.5915141 0 0 0 2.555916,2.591573 2.5557289,2.5915141 0 0 0 2.555917,-2.591573 V 77.265051 H 70.011747 V 22.447725 H 54.532072 v -4.492749 a 2.5557289,2.5915141 0 0 0 -2.555917,-2.591573 z" />
+    <circle
+       style="opacity:0.5;fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;paint-order:fill markers stroke"
+       id="path5"
+       cx="51.976154"
+       cy="18.613184"
+       r="1.8687494" />
+    <circle
+       style="opacity:0.5;fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;paint-order:fill markers stroke"
+       id="circle5"
+       cx="51.976154"
+       cy="81.368156"
+       r="1.8687494" />
+  </g>
+</svg>

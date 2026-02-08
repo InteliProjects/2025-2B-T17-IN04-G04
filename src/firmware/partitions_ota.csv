@@ -1,0 +1,12 @@
+# Partição de Dados NVS (Non-Volatile Storage)
+nvs,      data, nvs,     0x9000,   0x5000,
+# Partição para dados do processo OTA (Onde o ESP32 armazena qual firmware iniciar)
+otadata,  data, ota,     0xe000,   0x2000,
+# Partição de Calibração da RF (opcional, mas comum)
+phy_init, data, phy,     0x10000,  0x1000,
+# Partição para a Aplicação 'Factory' (Primeiro firmware a ser carregado)
+factory,  app,  factory, 0x20000,  0x1A0000,
+# Partição para o Firmware 1 (Onde o novo firmware é baixado durante a atualização OTA)
+ota_0,    app,  ota_0,   0x1C0000, 0x1A0000,
+# Partição para o Firmware 2
+ota_1,    app,  ota_1,   0x360000, 0x1A0000,
